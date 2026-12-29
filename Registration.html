@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <center>
+    <h1 style="color: rgb(234, 0, 255); background-color: bisque;">Student Registration Form</h1>
+    <form>
+        <label>Full Name: </label>
+        <input type="text" placeholder="Enter your full name" name="name">
+        <br><br>
+
+    <label>Email: </label>
+    <input type="email" placeholder="Enter your email" name="email">
+    <br><br>
+
+    <label>Mobile Number: </label>
+    <input type="number" placeholder="Enter your mobile number" name="mobile">
+    <br><br>
+
+    <label>DOB:</label>
+    <input type="date" name="dob">
+    <br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <input type="radio" name="gender" value="Other"> Other
+    <br><br>
+
+    <label>Address:</label>
+    <br>
+    <textarea  name="address" rows="2" cols="50" placeholder="Enter your address" ></textarea>
+    <br><br>
+
+    <label>City:</label>
+    <input type="text" placeholder="Enter your city" name="city">
+    <br><br>
+
+    <label>State:</label>
+
+<select name="state">
+    <option>Select State</option>
+    <option>Maharashtra</option>
+    <option>Gujarat</option>
+    <option>Goa</option>
+    <option>Karnataka</option>
+    <option>Rajasthan</option>
+    <option>Madhya Pradesh</option>
+</select>
+<br> 
+<br>
+
+    <label>Course:</label>
+    <select name="course">
+        <option>JAVA</option>
+        <option>Python</option>
+        <option>JavaScript</option>
+        <option>HTML</option>
+        <option>CSS</option>
+    </select>
+    <br><br> 
+
+ <label>Hightest Qualification:</label>
+ <select name="qualification">
+<option>Select Qualification</option>
+    <option>10th</option>
+    <option>12th</option>
+    <option>Diploma</option>
+    <option>Graduation</option>
+    <option>Post Graduation</option>
+ </select>
+ <br>
+<br>
+
+    <label>Hobbies:</label>
+    <input type="checkbox" name="hobbies" value="Reading"> Reading
+    <input type="checkbox" name="hobbies" value="Sports"> Sports
+    <input type="checkbox" name="hobbies" value="Music"> Music
+    <input type="checkbox" name="hobbies" value="Traveling"> Traveling
+    <input type="checkbox" name="hobbies" value="Gaming"> Gaming
+    <input type="checkbox" name="hobbies" value="other"> Other
+    <br><br>
+
+    <lavel>Profile Picture:</label>
+    <input type="file" name="profile_picture">
+    <br><br>
+
+    <input type="submit" value="Submit">
+    <br>
+    <br>
+    <input type="reset" value="Reset"> 
+    </form>
+</center>
+</body>
+</html>
